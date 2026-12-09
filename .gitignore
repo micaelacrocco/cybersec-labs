@@ -1,0 +1,8 @@
+*.ova
+*.vmdk
+*.iso
+*.qcow2
+*.vdi
+*.pcap
+*.ovpn
+*.env
