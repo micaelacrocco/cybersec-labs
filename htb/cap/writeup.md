@@ -5,7 +5,7 @@ Cap es una máquina Linux de dificultad fácil que corre un panel web ("Security
 
 ## Proof of Concept
 
-1. Escaneo de puertos con nmap. Un primer escaneo rápido confirma FTP (21), SSH (22) y HTTP (80) abiertos; un segundo escaneo con detección de versión y scripts por defecto identifica vsftpd 3.0.3, OpenSSH 8.2p1 sobre Ubuntu, y un servidor Gunicorn en el 80 que sirve un "Security Dashboard".
+1. Escaneo de puertos con nmap. Un primer escaneo rápido confirma FTP (21), SSH (22) y HTTP (80) abiertos,  un segundo escaneo con detección de versión y scripts por defecto identifica vsftpd 3.0.3, OpenSSH 8.2p1 sobre Ubuntu, y un servidor Gunicorn en el 80 que sirve un "Security Dashboard".
 
 Payload usado:
 
